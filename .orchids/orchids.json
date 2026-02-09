@@ -1,0 +1,11 @@
+{
+  "projectId": "89209e34-8d16-43d2-8f78-e2fe5d71f3f6",
+  "createdAt": 1770569236588,
+  "version": "1.0",
+  "startupCommands": [
+    "bun install; npx next dev --port 3000"
+  ],
+  "templateId": "any",
+  "vercelProjectId": "prj_CcPm6VCg9h9fjRGykVe6DI74Jk89",
+  "deployedWithUserToken": false
+}
