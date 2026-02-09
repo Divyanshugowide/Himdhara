@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="mountainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a8baa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a3a5c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="192" height="192" fill="#ffffff" rx="20"/>
+  
+  <!-- Letter H -->
+  <text x="96" y="75" font-family="serif" font-size="65" font-weight="700" text-anchor="middle" fill="url(#mountainGrad)">H</text>
+  
+  <!-- Mountain peaks -->
+  <g transform="translate(96, 120)">
+    <!-- Left peak -->
+    <path d="M -35 25 L -18 0 L 0 18 L -35 25 Z" fill="#2d5a7b" opacity="0.8"/>
+    <!-- Center peak (tallest) -->
+    <path d="M -18 25 L 0 -8 L 18 25 Z" fill="url(#mountainGrad)"/>
+    <!-- Right peak -->
+    <path d="M 0 18 L 18 0 L 35 25 L 0 18 Z" fill="#4a8baa" opacity="0.7"/>
+    
+    <!-- Snow caps -->
+    <path d="M -3 -8 L 0 -8 L 3 -3 L -3 -3 Z" fill="#e8f4f8"/>
+    <path d="M -20 0 L -18 0 L -15 4 L -20 4 Z" fill="#e8f4f8" opacity="0.8"/>
+    <path d="M 15 0 L 18 0 L 20 4 L 15 4 Z" fill="#e8f4f8" opacity="0.8"/>
+  </g>
+</svg>
